@@ -1,0 +1,5 @@
+*.log
+*.zip
+screenshots/
+Lab8_PhamMinhHoa_DTC235180075/
+node_modules/
